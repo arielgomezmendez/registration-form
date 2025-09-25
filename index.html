@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Registration Form</h1>
+  </header>
+
+  <section class="container">
+    <form class="form" action="#">
+      <div class="input-box">
+        <label>Full Name</label>
+        <input required="" placeholder="Enter full name" type="text">
+      </div>
+      <div class="column">
+        <div class="input-box" style="width: 50%; margin-right: 30px;" >
+          <label>Phone Number</label>
+          <input required="" placeholder="Enter phone number" type="telephone"  style="opacity: 0.4; cursor: not-allowed; pointer-events: none;">
+        </div>
+        <div class="input-box" style="width: 50%;">
+          <label>Birth Date</label>
+          <input required="" placeholder="Enter birth date" type="date" tabindex="-1" style="opacity: 0.4; cursor: not-allowed;">
+        </div>
+      </div>
+      <div class="gender-box">
+        <label>Gender</label>
+        <div class="gender-option">
+          <div class="gender">
+            <input checked="" name="gender" id="check-male" type="radio">
+            <label for="check-male">Male</label>
+          </div>
+          <div class="gender">
+            <input name="gender" id="check-female" type="radio">
+            <label for="check-female">Female</label>
+          </div>
+          <div class="gender">
+            <input name="gender" id="check-other" type="radio">
+            <label for="check-other">Prefer not to say</label>
+          </div>
+        </div>
+      </div>
+      <div class="input-box address">
+        <label>Address</label>
+        <input required="" placeholder="Enter street address" type="text">
+        <div class="column">
+          <div class="select-box"  style="opacity: 0.4;">
+            <select tabindex="-1" style="opacity: 0.4; cursor: not-allowed;">
+              <option hidden="">Country</option>
+              <option>USA</option>
+              <option>UK</option>
+              <option>Germany</option>
+              <option>Japan</option>
+            </select>
+          </div>
+          <input required="" placeholder="Enter your city" type="text">
+        </div>
+      </div>
+      <button>Submit</button>
+    </form>
+  </section>
+
+</body>
+
+</html>
